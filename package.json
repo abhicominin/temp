@@ -9,9 +9,20 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@react-spring/three": "^10.0.3",
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.5.0",
+    "cannon-es": "^0.20.0",
+    "framer-motion": "^12.38.0",
+    "glslify-loader": "^2.0.0",
+    "gsap": "^3.14.2",
+    "leva": "^0.10.1",
     "next": "16.2.1",
+    "r3f-perf": "^6.7.0",
+    "raw-loader": "^4.0.2",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "three": "^0.181.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
